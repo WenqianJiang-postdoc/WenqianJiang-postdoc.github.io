@@ -10,13 +10,13 @@ author_profile: true
 <!-- {% include base_path %} -->
 <!-- Download my [CV](http://github.com "CV"). -->
 
-* Jiang, W., Rangarajan, A., & Roald, L. (2025). [Consumer-based Carbon Costs: Integrating Consumer Carbon Preferences in Electricity Markets](https://arxiv.org/pdf/2508.01076). arXiv preprint arXiv:2508.01076.
+* Jiang, W., Rangarajan, A., & Roald, L. (2026). [Consumer-based Carbon Costs: Integrating Consumer Carbon Preferences in Electricity Markets](https://ieeexplore.ieee.org/abstract/document/11425819). IEEE Transactions on Energy Markets, Policy and Regulation 4(2), 306-319.
+
+* Jiang, W., Huber, O., Ferris, M. C., & Roald, L. (2026). [Can Carbon-Aware Electric Load Shifting Reduce Emissions? An Equilibrium-Based Analysis](https://dl.acm.org/doi/full/10.1145/3744255.3798127). Proceedings of the 17th ACM International Conference on Future and Sustainable Energy Systems, pp. 454-468.
 
 * Jiang, W., Shi, J., & Wu, C. (2025). [Statistically Feasible Robust Power System Operation](https://link.springer.com/chapter/10.1007/978-981-96-2612-0_1). In Power and Energy Resources: Modelling and Optimization (pp. 1-21). Singapore: Springer Nature Singapore.
 
-* Jiang, W., Huber, O., Ferris, M. C., & Roald, L. (2025). [Can Carbon-Aware Electric Load Shifting Reduce Emissions? An Equilibrium-Based Analysis](https://arxiv.org/pdf/2504.07248). arXiv preprint arXiv:2504.07248.
-
-* Jiang, W. & Roald, L. (2025). [Greening the Grid: Electricity Market Clearing with Consumer-Based Carbon Cost](https://doi.org/10.1016/j.segan.2025.101870). Sustainable Energy, Grids and Networks (early access)
+* Jiang, W. & Roald, L. (2025). [Greening the Grid: Electricity Market Clearing with Consumer-Based Carbon Cost](https://doi.org/10.1016/j.segan.2025.101870). Sustainable Energy, Grids and Networks, 101870.
 
 * Jiang, W. & Wu, C. (2024). [Optimal Electricity Procurement Enabled by Privacy-Preserving Samples](https://doi.org/10.1109/TEMPR.2024.3361873). IEEE Transactions on Energy Markets, Policy, and Regulation, 2(3), 339-349.
 
