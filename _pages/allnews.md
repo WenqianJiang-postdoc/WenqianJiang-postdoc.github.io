@@ -9,6 +9,15 @@ author_profile: true
 
 <!-- {% include base_path %} -->
 <!-- Download my [CV](http://github.com "CV"). -->
+
+**[2026/12]** Our Paper [Consumer Carbon Preferences in Electricity Markets: A Carbon-Cap Perspective and Its Comparison to the Carbon-Cost] was accepted in ACM e-Energy 2027 in Atlanta. Thank you for all my co-authors, [Prof. Line Roald](https://engineering.wisc.edu/directory/profile/line-roald/ "postdocP") and [Yuhao Chen]([https://pages.cs.wisc.edu/~ferris/](https://scholar.google.com/citations?user=YUJyCOMAAAAJ&hl=en)) 🫶!
+
+**[2026/11]** I will present our work 💡[Consumer-based Carbon Costs: Integrating Consumer Carbon Preferences in Electricity Markets](https://ieeexplore.ieee.org/abstract/document/11425819) at [INFORMS Annual Meeting](https://meetings.informs.org/wordpress/annual/) in Session Decarbonization and Optimization Analytics.
+
+**[2026/06]** I will present our work 💡[Can Carbon-Aware Electric Load Shifting Reduce Emissions? An Equilibrium-Based Analysis](https://dl.acm.org/doi/full/10.1145/3744255.3798127) at ACM e-Energy 2026!
+
+**[2026/01]** I was invited to the Emerging Scholars Forum 2026 at Nanyang Technological University! A very interesting and meaningful experience! Special thanks to the College of Engineering at NTU for the invitation 🫶!
+
 **[2025/12]** Our Paper [Can Carbon-Aware Electric Load Shifting Reduce Emissions? An Equilibrium-Based Analysis](https://arxiv.org/pdf/2504.07248) was accepted in ACM e-Energy 2026 in Banff, Canada. Thank you for all my co-authors, [Prof. Line Roald](https://engineering.wisc.edu/directory/profile/line-roald/ "postdocP"), [Prof. Michael C. Ferris](https://pages.cs.wisc.edu/~ferris/), and [Dr. Olivier Huber](https://nullptr.fr/) 🫶!
 
 **[2025/10]** I was invited to present our work 💡[Electricity Markets with Consumer-based Carbon Costs: A New Paradigm for Greening the Grid](https://arxiv.org/pdf/2508.01076) at [INFORMS Annual Meeting](https://meetings.informs.org/wordpress/annual/?_gl=1*1nkyjf9*_gcl_au*MzY4MzE3MTMuMTc2MTY3NjE0Mw..) in Session Optimization of Power Systems. Special thanks to [Prof. Daniel Bienstock](https://scholar.google.com/citations?user=pbbFBNUAAAAJ&hl=zh-CN&oi=ao) for the invitation 🫶!
