@@ -10,7 +10,7 @@ author_profile: true
 <!-- {% include base_path %} -->
 <!-- Download my [CV](http://github.com "CV"). -->
 
-**[2026/12]** Our Paper [Consumer Carbon Preferences in Electricity Markets: A Carbon-Cap Perspective and Its Comparison to the Carbon-Cost] was accepted in ACM e-Energy 2027 in Atlanta. Thank you for all my co-authors, [Prof. Line Roald](https://engineering.wisc.edu/directory/profile/line-roald/ "postdocP") and [Yuhao Chen]([https://pages.cs.wisc.edu/~ferris/](https://scholar.google.com/citations?user=YUJyCOMAAAAJ&hl=en)) 🫶!
+**[2026/12]** Our Paper "Consumer Carbon Preferences in Electricity Markets: A Carbon-Cap Perspective and Its Comparison to the Carbon-Cost" was accepted in ACM e-Energy 2027 in Atlanta. Thank you for all my co-authors, [Prof. Line Roald](https://engineering.wisc.edu/directory/profile/line-roald/ "postdocP") and [Yuhao Chen]([https://pages.cs.wisc.edu/~ferris/](https://scholar.google.com/citations?user=YUJyCOMAAAAJ&hl=en)) 🫶!
 
 **[2026/11]** I will present our work 💡[Consumer-based Carbon Costs: Integrating Consumer Carbon Preferences in Electricity Markets](https://ieeexplore.ieee.org/abstract/document/11425819) at [INFORMS Annual Meeting](https://meetings.informs.org/wordpress/annual/) in Session Decarbonization and Optimization Analytics.
 
