@@ -10,12 +10,14 @@ redirect_from:
 
 I'm currently a Research Associate in Electrical and Computer Engineering at University of Wisconsin-Madison, advised by [Prof. Line Roald](https://engineering.wisc.edu/directory/profile/line-roald/ "postdocP"). I obtained my Ph.D. degree in Computer and Information Engineering from The Chinese University of Hong Kong, Shenzhen, advised by [Prof. Chenye Wu](https://www.wuchenye.cn/ "phdP"). Download my [CV](/my_cv.pdf){:target="_blank"}.
 
-The global clean energy transition and the widespread electrification of sectors like transportation, manufacturing, and heating are creating larger, more distributed, and increasingly uncertain power systems. This shift challenges the adequacy of the traditional generation-follows-load power system operation paradigm and calls for advanced methods to achieve dynamic supply-demand coordination. My long-term research vision is to develop foundational models and algorithms necessary to achieve this coordination, thereby enhancing the reliability, efficiency, and sustainability of power and energy systems. In pursuit of this vision, my current research focuses on designing robust sample-based methods to manage uncertainties and employ potential dynamic flexibility to coordinate system stakeholders.
+The electric power system is undergoing an unprecedented transformation, driven by the growing penetration of weather-dependent renewable generation and the rapid expansion of flexible electricity demand. As a result, grid operations are shifting from a traditional paradigm in which generation primarily follows load toward one in which flexible demand is increasingly coordinated in response to time-varying and uncertain renewable supply. This transformation creates two fundamental decision challenges: how to coordinate flexible demand and how to guarantee performance under uncertainty. My research develops analytical foundations and decision-making methods for these two challenges, with a particular focus on carbon-aware demand coordination and performance-guaranteed sample utilization. 
 
 ### Research Interests ###
 * Modelling and Optimization of the Electric Grid
 * Decision-Making under Uncertainty and Sample-Oriented Methods
 * Carbon-Aware Load Shifting and Electricity Market Design
+* Data-Driven and Machine Learning Methods for Power System Operations
+* Assessing and Mitigating Grid-Ignited Wildfire Risk
 
 ### Education ###
 * Ph.D in The Chinese University of Hong Kong, Shenzhen, 2024
